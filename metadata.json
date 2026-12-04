@@ -1,0 +1,6 @@
+{
+  "name": "Recruitment Sandbox",
+  "description": "An interactive recruiting sandbox to model positions, generate optimized LinkedIn job descriptions, tailored 10-question interview guides, and 30-60-90 day onboarding plans with live checklists and rating matrices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
